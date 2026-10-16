@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "gini": { "type": "http", "url": "https://revenue.agints.com/mcp" }
+  }
+}

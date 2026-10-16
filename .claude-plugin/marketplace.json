@@ -1,0 +1,9 @@
+{
+  "name": "agints",
+  "owner": { "name": "Agints", "email": "info@agints.com", "url": "https://agints.com/free" },
+  "metadata": { "description": "Agints \"Big [Job] Agent\" plugins for Claude Code.", "version": "0.1.0" },
+  "plugins": [
+    { "name": "agints-documents", "source": "./plugins/agints-documents", "description": "Big Documents Agent: get answers from contracts, leases, bid packets, and policies, with the page number for every point.", "version": "0.1.0", "author": { "name": "Agints", "email": "info@agints.com" }, "homepage": "https://agints.com/free", "license": "MIT", "category": "productivity", "keywords": ["documents","contracts","leases","bids","policies"] },
+    { "name": "agints-gini", "source": "./plugins/agints-gini", "description": "Big Receptionist Agent: Gini answers when you can't, and books the job.", "version": "0.1.0", "author": { "name": "Agints", "email": "info@agints.com" }, "homepage": "https://agints.com/free", "license": "MIT", "category": "productivity", "keywords": ["missed calls","booking","appointments","callbacks"] }
+  ]
+}

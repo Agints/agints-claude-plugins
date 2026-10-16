@@ -1,0 +1,21 @@
+{
+  "name": "agints-documents",
+  "displayName": "Big Documents Agent",
+  "version": "0.1.0",
+  "description": "Get answers from contracts, leases, bid packets, and policies, with the page number for every point.",
+  "author": {
+    "name": "Agints",
+    "email": "info@agints.com",
+    "url": "https://agints.com/free"
+  },
+  "homepage": "https://agints.com/free",
+  "license": "MIT",
+  "keywords": [
+    "documents",
+    "contracts",
+    "leases",
+    "bids",
+    "policies",
+    "pdf"
+  ]
+}

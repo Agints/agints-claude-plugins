@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "big-documents": { "type": "http", "url": "https://docs.agints.com/mcp" }
+  }
+}

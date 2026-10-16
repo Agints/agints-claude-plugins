@@ -1,0 +1,20 @@
+{
+  "name": "agints-gini",
+  "displayName": "Big Receptionist Agent",
+  "version": "0.1.0",
+  "description": "Gini answers when you can't, and books the job. Missed-call booking for HVAC, med spa, salon, and law firm teams.",
+  "author": {
+    "name": "Agints",
+    "email": "info@agints.com",
+    "url": "https://agints.com/free"
+  },
+  "homepage": "https://agints.com/free",
+  "license": "MIT",
+  "keywords": [
+    "missed calls",
+    "booking",
+    "appointments",
+    "callbacks",
+    "small business"
+  ]
+}
